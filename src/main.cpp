@@ -28,7 +28,7 @@ int main() {
         // -------------------------------
         // Строим список из текстового файла inlet.in
         std::cout << "\n=== Считываем список из текстового файла inlet.in ===\n";
-	ListNode* headFromText = ListSerializer::BuildListFromTextFile("../../inlet.in");
+		ListNode* headFromText = ListSerializer::BuildListFromTextFile("../../inlet.in");
         
         std::cout << "Список успешно создан из inlet.in.\n";
 
